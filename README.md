@@ -100,7 +100,4 @@ See [Daily-Log](Daily-Log/).
 
 This placement strengthened my ability to move from theoretical concepts to practical implementation. I gained experience with database design and integration, backend development, application security, file handling, system diagnostics and technical documentation. It also developed my communication, planning, collaboration and problem-solving skills through work involving colleagues and existing systems.
 
-## Contact
-- **Email:** Kjcooljj@gmail.com
-
 ---
